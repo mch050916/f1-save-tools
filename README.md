@@ -1,6 +1,6 @@
 # F1 Save Tools
 
-Edit F1 Manager 24 career saves as a normal SQLite database in VS Code. One Python script unpacks a save into an editable `.db`, then packs your edits back in, with a backup and safety checks first.
+Edit F1 Manager 24 career saves (Compatible with the 2026 mod) as a normal SQLite database in VS Code. One Python script unpacks a save into an editable `.db`, then packs your edits back in, with a backup and safety checks first.
 
 A personal tool for my own career saves. The game stores each career as a zlib-compressed block holding SQLite databases, so once it's unpacked any SQLite editor works on it.
 
